@@ -155,6 +155,7 @@ fn license_allows_access(license: &PortalLicense) -> bool {
         "wtf+gfy",
         "zlib",
         "mozillapublic",
+        "sunsetprotocol",
     ]
     .into_boxed_slice();
 
